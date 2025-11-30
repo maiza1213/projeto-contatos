@@ -1,0 +1,30 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Adicionar Contato</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-item>
+    <ion-input
+      placeholder="Nome"
+      [(ngModel)]="nome">
+    </ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-input
+      placeholder="Telefone"
+      [(ngModel)]="telefone">
+    </ion-input>
+  </ion-item>
+
+  <ion-button expand="full" (click)="salvar()">
+    Salvar
+  </ion-button>
+
+</ion-content>
+
+
+
